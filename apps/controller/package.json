@@ -1,0 +1,8 @@
+{
+  "name": "controller",
+  "version": "0.0.0",
+  "dependencies": {
+    "ioredis": "^5.3.0",
+    "@meshshield/shared": "*"
+  }
+}
