@@ -100,10 +100,12 @@ setInterval(async () => {
   }
 }, 1000);
 
-fastify.listen({ port: 3000, host: '0.0.0.0' }, (err) => {
+const PORT = process.env.PORT || 3000;
+
+fastify.listen({ port: parseInt(PORT), host: '0.0.0.0' }, (err) => {
   if (err) {
     console.error(err);
     process.exit(1);
   }
-  console.log("🚀 Phase 1 Gateway running on http://localhost:3000");
+  console.log(`🚀 Gateway ${process.env.GATEWAY_ID || 'local'} is running on port ${PORT}`);
 });
